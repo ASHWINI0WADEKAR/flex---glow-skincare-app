@@ -5,12 +5,9 @@
 *.swp
 .DS_Store
 .atom/
-.build/
 .buildlog/
 .history
 .svn/
-.swiftpm/
-migrate_working_dir/
 
 # IntelliJ related
 *.iml
@@ -25,21 +22,70 @@ migrate_working_dir/
 
 # Flutter/Dart/Pub related
 **/doc/api/
-**/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
 /build/
-/coverage/
+/pubspec.lock
 
-# Symbolication related
-app.*.symbols
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
 
-# Obfuscation related
-app.*.map.json
+# iOS/XCode related
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/.project
+**/ios/**/Pods/Pods.xcodeproj/*.pbxuser
+**/ios/**/Pods/Pods.xcodeproj/*.mode1v3
+**/ios/**/Pods/Pods.xcodeproj/*.mode2v3
+**/ios/**/Pods/Pods.xcodeproj/*.moved-aside
+**/ios/**/Pods/Pods.xcodeproj/*.perspectivev3
+**/ios/**/Pods/Pods.xcodeproj/**/*sync/
+**/ios/**/Pods/Pods.xcodeproj/**/.sconsign.dblite
+**/ios/**/Pods/Pods.xcodeproj/**/.tags*
+**/ios/**/Pods/Pods.xcodeproj/**/.vagrant/
+**/ios/**/Pods/Pods.xcodeproj/**/DerivedData/
+**/ios/**/Pods/Pods.xcodeproj/**/ModuleCache/
+**/ios/**/Pods/Pods.xcodeproj/**/PrecompiledHeaders/
+**/ios/**/Pods/Pods.xcodeproj/**/archives/
+**/ios/**/Pods/Pods.xcodeproj/**/build/
+**/ios/**/Pods/Pods.xcodeproj/**/index/
+**/ios/**/Pods/Pods.xcodeproj/**/logs/
+**/ios/**/Pods/Pods.xcodeproj/**/tmp/
+**/ios/**/Pods/Pods.xcodeproj/**/xcuserdata/
+**/ios/**/Pods/Pods.xcodeproj/**/SCMBackup/
+**/ios/flutter/ephemeral/
+**/ios/Flutter/App.framework/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Windows
+Thumbs.db
+
+# macOS
+**/*.DS_Store
