@@ -55,7 +55,7 @@ An advanced Flutter application that combines AI-powered skin analysis with pers
 ### Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/flexx-gloww-skincare-app.git
+   git clone https://github.com/username/flexx-gloww-skincare-app.git
    ```
 2. Navigate to the project directory:
    ```bash
